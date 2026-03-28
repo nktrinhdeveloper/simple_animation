@@ -1,0 +1,9 @@
+Completion:
+  HeaderInsertion: Never
+Diagnostics:
+  UnusedIncludes: None
+CompileFlags:
+  Add : [
+    "-I/home/stick/dev/c/SimpleAnimation/src"
+  ]
+
